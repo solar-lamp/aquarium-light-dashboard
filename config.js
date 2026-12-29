@@ -11,7 +11,7 @@ window.AQUARIUM_CONFIG = {
         port: 8084,
         protocol: "wss",
         path: "/mqtt",
-        username: "YOUR_EMQX_USERNAME",
-        password: "YOUR_EMQX_PASSWORD"
+        username: "Aqua_web",
+        password: "sdey123a"
     }
 };
