@@ -152,7 +152,7 @@ fun SettingsScreen(onBack: () -> Unit, onOpenMembers: () -> Unit) {
             ValueRow("Port", current.port.toString()) { editing = Field.PORT }
         }
         if (!current.hasCredentials) {
-            MutedText("Enter your HiveMQ username and password to connect.", Modifier.padding(top = 10.dp))
+            MutedText("Enter your EMQX broker username and password to connect.", Modifier.padding(top = 10.dp))
         }
         }
 

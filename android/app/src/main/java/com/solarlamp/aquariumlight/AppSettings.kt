@@ -73,7 +73,7 @@ class AppSettings(context: Context) {
     private fun put(key: String, value: String) = prefs.edit().putString(key, value).apply()
 
     companion object {
-        const val DEFAULT_HOST = "8f4859d367254182889b312a863177b0.s1.eu.hivemq.cloud"
+        const val DEFAULT_HOST = "k3c861e3.aka.ap-southeast-1.emqxsl.com"
         const val DEFAULT_TLS_PORT = 8883
 
         private const val KEY_NAME = "user_name"

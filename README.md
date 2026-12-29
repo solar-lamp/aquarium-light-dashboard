@@ -4,13 +4,13 @@ An ESP8266 aquarium light controller with a web dashboard.
 
 The device switches a relay on a two-slot daily schedule. It keeps time with a
 DS3231 RTC, so the schedule keeps running with no internet. When it is online,
-it syncs the clock over NTP and reports to an MQTT broker (HiveMQ Cloud). The
+it syncs the clock over NTP and reports to an MQTT broker (EMQX Serverless). The
 static web page in this repo talks to the same broker to show status, change
 the mode and edit the schedule.
 
 ```
 ┌────────────┐   MQTT/TLS   ┌──────────────┐   MQTT/WSS   ┌────────────────┐
-│  ESP8266   │ ───────────▶ │    HiveMQ    │ ◀─────────── │ Web dashboard  │
+│  ESP8266   │ ───────────▶ │     EMQX     │ ◀─────────── │ Web dashboard  │
 │ relay, RTC │ ◀─────────── │    broker    │ ───────────▶ │  (index.html)  │
 └────────────┘              └──────────────┘              └────────────────┘
 ```
@@ -32,6 +32,11 @@ Pages works). The broker settings are in `config.js`.
 
 Everything in `config.js` is public to anyone who can load the page. Use a
 broker user whose permissions only cover `aquarium/#`, not an admin account.
+
+The dashboard connects over secure WebSocket (`wss`, port 8084, path
+`/mqtt`). The device and the Android app use MQTT over TLS on port 8883.
+EMQX Serverless certificates chain to a public root that browsers and Android
+already trust, so nothing needs to be installed.
 
 ## Android app
 
