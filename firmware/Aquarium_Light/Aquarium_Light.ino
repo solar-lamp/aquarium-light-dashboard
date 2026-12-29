@@ -59,7 +59,9 @@ const char* const SETUP_AP_NAME          = "AquariumLight_Setup";
 const uint16_t    SETUP_PORTAL_TIMEOUT_S = 180;   // then carry on offline
 const uint16_t    SETUP_PORTAL_LONG_S    = 900;   // when the broker login is missing
 
-const char* const DEFAULT_MQTT_HOST = "8f4859d367254182889b312a863177b0.s1.eu.hivemq.cloud";
+// EMQX Serverless deployment (MQTT over TLS on port 8883). Only a default for
+// the setup hotspot and first boot: the device keeps the host it was given in flash.
+const char* const DEFAULT_MQTT_HOST = "k3c861e3.aka.ap-southeast-1.emqxsl.com";
 
 const char* const FIRMWARE_URL =
     "https://github.com/solar-lamp/aquarium-light-dashboard/releases/download/firmware-latest/firmware.bin";

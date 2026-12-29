@@ -1,15 +1,17 @@
-// Broker connection for the dashboard.
+// Broker connection for the dashboard (EMQX Serverless, MQTT over secure
+// WebSocket: port 8084, path /mqtt).
 //
 // Everything in this file is visible to anyone who opens the page, so use a
-// broker user restricted to the aquarium/# topics (HiveMQ Cloud → Access
-// Management), not an admin account.
+// broker user whose permissions only cover the aquarium/# topics (EMQX
+// console → Access Control → Authorization), not an admin account.
+// Fill in the username and password you created in the EMQX console.
 window.AQUARIUM_CONFIG = {
     mqtt: {
-        host: "8f4859d367254182889b312a863177b0.s1.eu.hivemq.cloud",
-        port: 8884,
+        host: "k3c861e3.aka.ap-southeast-1.emqxsl.com",
+        port: 8084,
         protocol: "wss",
         path: "/mqtt",
-        username: "aquarium_admin",
-        password: "sdey123A"
+        username: "Aqua_web",
+        password: "sdey123a"
     }
 };

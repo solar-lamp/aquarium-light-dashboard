@@ -8,7 +8,7 @@
 
 #pragma once
 
-const char* const MQTT_HOST     = "8f4859d367254182889b312a863177b0.s1.eu.hivemq.cloud";
+const char* const MQTT_HOST     = "k3c861e3.aka.ap-southeast-1.emqxsl.com";
 const uint16_t    MQTT_PORT     = 8883;   // MQTT over TLS
 const char* const MQTT_USER     = "";
 const char* const MQTT_PASSWORD = "";
